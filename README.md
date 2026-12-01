@@ -18,6 +18,9 @@
 - Unit I – C++ Programming Basics and OOP Concepts
 - Unit II – Inheritance
 - Unit III – Polymorphism
+- Unit 4
+- Unit 5
+- Unit 6
 ---
 
 # Unit I
@@ -78,6 +81,46 @@
 15. Payment System
 16. Payroll Mini-Project
 ---
+Unit IV – Files and Streams
+Writing and Reading Text Files
+Appending and Copying Files
+Counting and Searching File Data
+Student Records
+File Pointer Navigation
+Binary File Operations
+File Error Handling
+File Statistics
+Student Record Manager
+Library Record Manager
+
+Unit V – Exception Handling and Templates
+Checked Division
+Built-in and Custom Exceptions
+Marks Validation
+Exception Propagation and Rethrowing
+RAII
+Function Templates
+Mixed-Type Templates
+Template Sorting
+Class Templates
+Template Argument Deduction
+Non-Type Parameters
+Variable Templates
+Generic Stack
+
+Unit VI – Standard Template Library (STL)
+Array and Vector
+Deque, List and Forward List
+Stack, Queue and Priority Queue
+Set and Multiset
+Map and Multimap
+Unordered Containers
+Iterators
+Sorting and Searching Algorithms
+Copying, Filtering and Counting
+Safe Erasure
+Record Sorting
+Inventory and Service Queue Mini-Project
 
 ## Description
 
@@ -114,30 +157,86 @@ OOP-Cpp-CIE-Submission/
 │   ├── Program-05_Hierarchical_Inheritance/
 │   ├── Program-06_Multiple_Inheritance/
 │   ├── Program-07_Multiple_Inheritance_Ambiguity/
-│   ├── Program-08_Constructor_Destructor_Order/
+│   ├── Program-08_Constructor_and_Destructor_Order/
 │   ├── Program-09_Parameterized_Base_Constructor/
 │   ├── Program-10_Function_Overriding/
 │   ├── Program-11_Abstract_Class/
 │   ├── Program-12_Virtual_Base_Class/
 │   ├── Program-13_Friend_Class/
 │   ├── Program-14_Nested_Class/
-│   ├── Program-15_Vehicle_Rental/
+│   ├── Program-15_Vehicle_Rental_System/
+│   └── Program-16_Employee_Payroll_System/
+│
+├── Unit-III/
+│   ├── Program-01_Function_Overloading/
+│   ├── Program-02_Area_Calculator/
+│   ├── Program-03_Unary_Minus_Operator/
+│   ├── Program-04_Prefix_Postfix_Increment/
+│   ├── Program-05_Complex_Number_Addition/
+│   ├── Program-06_Distance_Comparison/
+│   ├── Program-07_Friend_Non_Member_Operator/
+│   ├── Program-08_Base_Pointer_Without_Virtual/
+│   ├── Program-09_Base_Pointer_With_Virtual/
+│   ├── Program-10_Base_Reference_With_Virtual/
+│   ├── Program-11_Abstract_Class/
+│   ├── Program-12_Collection_of_Shape_Pointers/
+│   ├── Program-13_Virtual_Destructor/
+│   ├── Program-14_Object_Slicing/
+│   ├── Program-15_Payment_System/
 │   └── Program-16_Employee_Payroll/
 │
-└── Unit-III/
-    ├── Program-01_Function_Overloading/
-    ├── Program-02_Area_Calculator/
-    ├── Program-03_Unary_Minus_Operator/
-    ├── Program-04_Prefix_Postfix_Increment/
-    ├── Program-05_Complex_Number_Addition/
-    ├── Program-06_Distance_Comparison/
-    ├── Program-07_Friend_Non_Member_Operator/
-    ├── Program-08_Base_Pointer_Without_Virtual/
-    ├── Program-09_Base_Pointer_With_Virtual/
-    ├── Program-10_Base_Reference_With_Virtual/
-    ├── Program-11_Abstract_Class/
-    ├── Program-12_Collection_of_Shape_Pointers/
-    ├── Program-13_Virtual_Destructor/
-    ├── Program-14_Object_Slicing/
-    ├── Program-15_Payment_System/
-    └── Program-16_Employee_Payroll/
+├── Unit-IV/
+│   ├── Program-01_Write_Text_to_File/
+│   ├── Program-02_Read_Text_from_File/
+│   ├── Program-03_Append_Data_to_File/
+│   ├── Program-04_Copy_One_Text_File_into_Another/
+│   ├── Program-05_Count_Lines_Words_and_Characters/
+│   ├── Program-06_Search_Word_in_File/
+│   ├── Program-07_Store_Student_Records_in_Text_File/
+│   ├── Program-08_Read_and_Search_Student_Records/
+│   ├── Program-09_Update_Student_Record_using_Temporary_File/
+│   ├── Program-10_File_Pointer_Navigation/
+│   ├── Program-11_Binary_File_Record_Writing_Reading/
+│   ├── Program-12_Random_Access_in_Binary_File/
+│   ├── Program-13_File_Error_Handling_and_Stream_States/
+│   ├── Program-14_File_Statistics_Mini_Project/
+│   ├── Program-15_Student_Record_Manager_Mini_Project/
+│   └── Program-16_Library_Record_Mini_Project/
+│
+├── Unit-V/
+│   ├── Program-01_Checked_Division/
+│   ├── Program-02_Built_in_Exception_Values/
+│   ├── Program-03_Marks_Validation/
+│   ├── Program-04_Custom_Exception/
+│   ├── Program-05_Propagation_Rethrow_RAII/
+│   ├── Program-06_Checked_Library_Access/
+│   ├── Program-07_Function_Template_Maximum/
+│   ├── Program-08_Mixed_Type_Template/
+│   ├── Program-09_Template_Sorting/
+│   ├── Program-10_Class_Template_Default_Type/
+│   ├── Program-11_Class_Template_Argument_Deduction/
+│   ├── Program-12_User_Defined_Deduction_Guide/
+│   ├── Program-13_Non_Type_Parameter/
+│   ├── Program-14_Variable_Templates/
+│   └── Program-15_Checked_Generic_Stack/
+│
+└── Unit-VI/
+    ├── Program-01_Array_Fixed_Size_Readings/
+    ├── Program-02_Vector_Size_Reserve_Resize/
+    ├── Program-03_Deque_Two_Ended_Tasks/
+    ├── Program-04_List_Sort_And_Insert/
+    ├── Program-05_Forward_List_Insert_Erase/
+    ├── Program-06_Stack_LIFO_History/
+    ├── Program-07_Queue_FIFO_Service/
+    ├── Program-08_Priority_Queue_Max_Min/
+    ├── Program-09_Set_And_Multiset/
+    ├── Program-10_Map_Non_Inserting_Lookup/
+    ├── Program-11_Multimap_Equal_Range/
+    ├── Program-12_Unordered_Sets_And_Maps/
+    ├── Program-13_Iterators_And_Half_Open_Ranges/
+    ├── Program-14_Sorting_Searching_Binary_Bounds/
+    ├── Program-15_Copying_Filtering_Counting/
+    ├── Program-16_Safe_Erasure_Erase_Remove/
+    ├── Program-17_Record_Sorting_With_Tie_Breaking/
+    └── Program-18_Inventory_And_Service_Queue/
+
